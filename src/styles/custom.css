@@ -1,0 +1,175 @@
+:root {
+	--sl-color-accent-low: #d7ecec;
+	--sl-color-accent: #1f6f78;
+	--sl-color-accent-high: #13474d;
+	--sl-color-white: #1c2430;
+	--sl-color-gray-1: #243140;
+	--sl-color-gray-2: #3b4a5a;
+	--sl-color-gray-3: #5b6b7a;
+	--sl-color-gray-4: #8b97a3;
+	--sl-color-gray-5: #c5ced6;
+	--sl-color-gray-6: #e6eaee;
+	--sl-color-black: #f7f4ee;
+	--sl-content-width: 48rem;
+	--clock-face: #fffdf8;
+	--clock-ink: #1f6f78;
+	--clock-hour: #c45c26;
+	--clock-card: #fffaf2;
+	--clock-border: #e4d8c4;
+	--clock-ok: #1f7a4d;
+	--clock-bad: #b42318;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #d7ecec;
+	--sl-color-accent: #1f6f78;
+	--sl-color-accent-high: #13474d;
+	--sl-color-white: #1c2430;
+	--sl-color-gray-1: #243140;
+	--sl-color-gray-2: #3b4a5a;
+	--sl-color-gray-3: #5b6b7a;
+	--sl-color-gray-4: #8b97a3;
+	--sl-color-gray-5: #c5ced6;
+	--sl-color-gray-6: #e6eaee;
+	--sl-color-gray-7: #f3efe6;
+	--sl-color-black: #fbf8f2;
+}
+
+:root[data-theme='dark'] {
+	--sl-color-accent-low: #16383c;
+	--sl-color-accent: #7ec8cf;
+	--sl-color-accent-high: #d7f3f5;
+	--clock-face: #1b2830;
+	--clock-ink: #d7f3f5;
+	--clock-hour: #f0a36b;
+	--clock-card: #172228;
+	--clock-border: #2d424a;
+	--clock-ok: #7dcea0;
+	--clock-bad: #f0a8a0;
+}
+
+.hero .tagline {
+	max-width: 36rem;
+}
+
+.clock-lab {
+	margin: 1.5rem 0 2rem;
+	padding: 1.1rem;
+	border: 1px solid var(--clock-border);
+	border-radius: 1rem;
+	background: var(--clock-card);
+}
+
+.clock-lab h2,
+.clock-lab h3 {
+	margin-top: 0;
+}
+
+.clock-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.25rem;
+	align-items: flex-start;
+	justify-content: center;
+}
+
+.clock-panel {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.5rem;
+	min-width: 12rem;
+}
+
+.clock-panel strong {
+	font-size: 1.05rem;
+}
+
+.clock-face {
+	display: block;
+}
+
+.clock-controls {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+	gap: 0.85rem;
+	margin: 1rem 0;
+}
+
+.clock-controls label {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	font-size: 0.92rem;
+	font-weight: 650;
+}
+
+.clock-controls input,
+.clock-controls select,
+.clock-lab button {
+	font: inherit;
+}
+
+.clock-controls input,
+.clock-controls select {
+	padding: 0.45rem 0.55rem;
+	border: 1px solid var(--clock-border);
+	border-radius: 0.55rem;
+	background: var(--clock-face);
+	color: var(--sl-color-white);
+}
+
+.clock-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6rem;
+	margin-top: 0.4rem;
+}
+
+.clock-lab button {
+	cursor: pointer;
+	border: 0;
+	border-radius: 999px;
+	padding: 0.5rem 1rem;
+	background: var(--sl-color-accent);
+	color: #fff;
+	font-weight: 700;
+}
+
+.clock-lab button.secondary {
+	background: transparent;
+	color: var(--sl-color-accent);
+	border: 1px solid var(--sl-color-accent);
+}
+
+.clock-lab button:disabled {
+	opacity: 0.55;
+	cursor: not-allowed;
+}
+
+.clock-steps {
+	margin: 1rem 0 0;
+	padding-left: 1.2rem;
+}
+
+.clock-feedback {
+	margin-top: 1rem;
+	padding: 0.8rem 0.95rem;
+	border-radius: 0.75rem;
+	font-weight: 650;
+}
+
+.clock-feedback.ok {
+	background: color-mix(in srgb, var(--clock-ok) 16%, transparent);
+	color: var(--clock-ok);
+}
+
+.clock-feedback.bad {
+	background: color-mix(in srgb, var(--clock-bad) 14%, transparent);
+	color: var(--clock-bad);
+}
+
+.clock-score {
+	margin: 0 0 0.8rem;
+	color: var(--sl-color-gray-2);
+}

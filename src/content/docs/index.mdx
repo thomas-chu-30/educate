@@ -1,0 +1,40 @@
+---
+title: 理科複習本
+description: 把國小到高中遇到的數學、物理、化學難題記下來，回家再練一次。
+template: splash
+hero:
+  tagline: 學校卡住的地方，回家用自己的步調再走一次。先從時鐘開始。
+  actions:
+    - text: 開始複習時鐘
+      link: /educate/math/elementary/time/after-duration/
+      icon: right-arrow
+    - text: 這本筆記怎麼用
+      link: /educate/how-to-use/
+      icon: open-book
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+這本網站是給回家複習用的。每一則都會記下：當時卡在哪裡、觀念是什麼、怎麼一步一步算，以及可以再練的題目。
+
+現在先放上國小數學的第一個主題：**一個時間點，過一段時間之後，會走到哪裡。**
+
+<CardGrid>
+	<Card title="數學" icon="pencil">
+		從國小時鐘開始，之後會慢慢補上分數、幾何、代數，一路記到高中。
+		[進入數學](/educate/math/)
+	</Card>
+	<Card title="物理" icon="rocket">
+		之後會把力、光、電這些卡住的地方記在這裡。
+		[看看物理](/educate/physics/)
+	</Card>
+	<Card title="化學" icon="document">
+		之後會把物質、反應、實驗觀察記在這裡。
+		[看看化學](/educate/chemistry/)
+	</Card>
+	<Card title="現在就可以練" icon="puzzle">
+		選一個時間，加上一段時間，看指針走到哪裡。
+		[去做時鐘練習](/educate/math/elementary/time/practice/)
+	</Card>
+</CardGrid>

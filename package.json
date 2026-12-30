@@ -1,0 +1,19 @@
+{
+  "name": "educate",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.4",
+    "@astrojs/vue": "^7.1.7",
+    "astro": "^7.3.6",
+    "sharp": "^0.35.3",
+    "vue": "^3.5.48"
+  }
+}

@@ -1,0 +1,53 @@
+---
+title: 時間點和一段時間
+description: 先分清楚「現在幾點」和「過了多久」，後面才算得對。
+prev:
+  link: /educate/math/elementary/time/
+  label: 時間與時鐘
+next:
+  link: /educate/math/elementary/time/after-duration/
+  label: 過一段時間之後
+---
+
+import AnalogClock from '../../../../../components/clock/AnalogClock.vue';
+
+## 當時卡在哪裡
+
+題目如果寫「3 點 20 分再過 40 分鐘」，很容易把兩個東西混在一起：
+
+- **3 點 20 分**是一個時間點，好像地圖上的一個位置。
+- **40 分鐘**是一段長度，好像走了多遠。
+
+時間點不會拿來直接加。要加的是「過了多久」。
+
+## 時鐘上的兩根針
+
+短針是時針，走得慢，告訴我們大約幾點。  
+長針是分針，走得快，告訴我們幾分。
+
+<div class="clock-row not-content">
+	<AnalogClock client:visible hour={3} minute={0} label="3 點：分針指著 12" />
+	<AnalogClock client:visible hour={3} minute={20} label="3 點 20 分：分針指著 4" />
+</div>
+
+記住這兩件事：
+
+1. 分針走一整圈，是 **60 分鐘**，也就是 **1 小時**。
+2. 分針指著 12，是整點；指著 6，是 30 分。
+
+## 上午和下午
+
+一天有 24 小時。鐘面上的數字只有 1 到 12，所以同一個「3 點」會出現兩次：一次在上午，一次在下午。
+
+這本筆記寫時間時，會一起寫上午或下午，才不會搞混。
+
+## 小檢查
+
+想一想：
+
+- 「下午 4 點」是時間點，還是一段時間？
+- 「再過 15 分鐘」是時間點，還是一段時間？
+
+答案：下午 4 點是時間點；15 分鐘是一段時間。
+
+下一頁就來算：[過一段時間之後](/educate/math/elementary/time/after-duration/)。
